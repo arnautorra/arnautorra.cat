@@ -10,7 +10,7 @@ html.has-cursor, html.has-cursor *, html.has-cursor *::before, html.has-cursor *
   --pad-grid: 80px;
   --pad-header: 28px;
   --header-h: 52px;
-  --thumb-h: 72px;
+  --thumb-h: 63px;
   --footer-h: 48px;
   --font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
